@@ -1,0 +1,407 @@
+{
+  "users": [
+    {
+      "id": "51050fe0-6f96-4ee2-9882-7d4116b413af",
+      "name": "aishwarya",
+      "email": "aishwarya@gmail.com",
+      "password": "$2a$10$5.9R7TzVwrXRxwUd6W/oGOVJk8ecbpPaqTly8Dgp/uinYzESbPo/m",
+      "role": "user",
+      "createdAt": "2025-12-11T18:02:45.817Z"
+    },
+    {
+      "id": "48c6b306-123e-4ef7-a3f6-5822f79b8caa",
+      "name": "Aish",
+      "email": "aish@gmail.com",
+      "password": "$2a$10$XWtpTgULe/Jmsppakh6pRONocxQlqMNayEdWr.zdAivnDUwylbr4S",
+      "role": "manager",
+      "createdAt": "2025-12-11T18:06:00.172Z"
+    },
+    {
+      "id": "3b26ff77-69f1-483d-abbd-e4d30c8ffa08",
+      "name": "Aish",
+      "email": "aish1@gmail.com",
+      "password": "$2a$10$gpEg3G0/3FIPyq9MKq5JkuMjFXa/OpGaULa2XDimRRVYCYnL3o1em",
+      "role": "manager",
+      "createdAt": "2025-12-11T18:13:53.022Z"
+    },
+    {
+      "id": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "name": "Daneshwari",
+      "email": "daneshwarinerti@gmail.com",
+      "password": "$2a$10$1aKxNXGU33ILFR30YLj7DODah/KK0DQ./8VUVi87.l2TLe0x.f0WO",
+      "role": "manager",
+      "createdAt": "2025-12-11T18:19:18.921Z"
+    },
+    {
+      "id": "2112d40b-a777-4d3b-a3dd-15d6e2d2eb4a",
+      "name": "Appu",
+      "email": "aaa@gmail.com",
+      "password": "$2a$10$MggWSAQg9HliII/MWt/1TOqGvDyu4ejLOnaob7oBxoO92raSAtGoC",
+      "role": "user",
+      "createdAt": "2025-12-11T18:21:31.244Z"
+    },
+    {
+      "id": "b7a73dc0-7dbb-4418-ba17-03d1a104a613",
+      "name": "Aishwarya Nerti",
+      "email": "aishu@gmail.com",
+      "password": "$2a$10$pA6.uKg0bVkx/Xy3w1nl0uc4ZSkWxQU3i3I4/PV.gJLLrQwHX5NKa",
+      "role": "manager",
+      "createdAt": "2025-12-11T18:37:39.276Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "8a86fa5e-c21b-4f13-82f6-1e91bc806cd9",
+      "title": "login page",
+      "description": "login page simple",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2025-12-12T00:00:00.000Z",
+      "createdBy": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "assignedTo": "51050fe0-6f96-4ee2-9882-7d4116b413af",
+      "createdAt": "2025-12-11T18:31:50.407Z",
+      "updatedAt": "2025-12-11T18:31:50.407Z"
+    },
+    {
+      "id": "5c5a5b00-4b02-403a-a4a6-948c8cc5893d",
+      "title": "login page",
+      "description": "login page simple",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2025-12-12T00:00:00.000Z",
+      "createdBy": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "assignedTo": "51050fe0-6f96-4ee2-9882-7d4116b413af",
+      "createdAt": "2025-12-11T18:31:53.215Z",
+      "updatedAt": "2025-12-11T18:31:53.216Z"
+    },
+    {
+      "id": "5591876f-1d65-452e-90bf-e9a62052f1df",
+      "title": "login page",
+      "description": "login page simple",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2025-12-12T00:00:00.000Z",
+      "createdBy": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "assignedTo": "51050fe0-6f96-4ee2-9882-7d4116b413af",
+      "createdAt": "2025-12-11T18:33:27.226Z",
+      "updatedAt": "2025-12-11T18:33:27.226Z"
+    },
+    {
+      "id": "37eb596b-a803-43d7-a2d2-47dd2c2c5c08",
+      "title": "login page",
+      "description": "login page simple",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2025-12-12T00:00:00.000Z",
+      "createdBy": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "assignedTo": "51050fe0-6f96-4ee2-9882-7d4116b413af",
+      "createdAt": "2025-12-11T18:33:28.564Z",
+      "updatedAt": "2025-12-11T18:33:28.566Z"
+    },
+    {
+      "id": "6b66cfab-dcbb-4166-9c65-f73236e483f1",
+      "title": "login page",
+      "description": "login page simple",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2025-12-12T00:00:00.000Z",
+      "createdBy": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "assignedTo": "51050fe0-6f96-4ee2-9882-7d4116b413af",
+      "createdAt": "2025-12-11T18:33:29.223Z",
+      "updatedAt": "2025-12-11T18:33:29.224Z"
+    },
+    {
+      "id": "5b799486-5161-4d9c-990d-5dea5a3825b6",
+      "title": "login page",
+      "description": "login page simple",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2025-12-12T00:00:00.000Z",
+      "createdBy": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "assignedTo": "51050fe0-6f96-4ee2-9882-7d4116b413af",
+      "createdAt": "2025-12-11T18:33:29.569Z",
+      "updatedAt": "2025-12-11T18:33:29.569Z"
+    },
+    {
+      "id": "6b6ee954-706e-4196-b27f-d9760f951333",
+      "title": "signup page",
+      "description": "create a signup page",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2025-12-12T00:00:00.000Z",
+      "createdBy": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "assignedTo": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "createdAt": "2025-12-11T18:36:11.412Z",
+      "updatedAt": "2025-12-11T18:36:11.412Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "3e319f16-504f-432e-ab28-8a59a3e9c447",
+      "taskId": "9f2e7b37-33d9-4be2-8424-7c6c34a22279",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "create login page",
+        "description": ""
+      },
+      "createdAt": "2025-12-11T18:23:22.795Z"
+    },
+    {
+      "id": "1ae7595d-3876-4da6-8a16-708b29255dff",
+      "taskId": "8417dd45-da4a-4c83-ba8c-30c395b92e44",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "create login page",
+        "description": ""
+      },
+      "createdAt": "2025-12-11T18:23:26.538Z"
+    },
+    {
+      "id": "a41d02a0-e70b-4e6b-87ee-c06d0b8b9ed0",
+      "taskId": "1531e173-2bb1-4e79-a0a2-06ef86d775e7",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "create login page",
+        "description": "ghfjjhn"
+      },
+      "createdAt": "2025-12-11T18:23:37.022Z"
+    },
+    {
+      "id": "df7af685-30ab-4dbf-a19e-99eb7f6a497c",
+      "taskId": "0f2ce99e-f0d9-45cd-9c5c-b62f95933419",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "create login page",
+        "description": "ghfjjhn"
+      },
+      "createdAt": "2025-12-11T18:23:39.022Z"
+    },
+    {
+      "id": "cb8f8ded-2fdc-4613-b8b7-8fb5e52262a3",
+      "taskId": "3533f90b-b742-4cb1-862d-2dea6bc1d184",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "gh",
+        "description": "ytghb"
+      },
+      "createdAt": "2025-12-11T18:24:09.036Z"
+    },
+    {
+      "id": "ef173a4f-c54f-4818-a5fa-502a12619866",
+      "taskId": "2b324d93-72d8-41be-add1-95f6985ca558",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "log file",
+        "description": "create a simple log file"
+      },
+      "createdAt": "2025-12-11T18:26:44.675Z"
+    },
+    {
+      "id": "f71cb3ae-a7b9-4833-9fa0-b58839e836e1",
+      "taskId": "d95dba3f-97e3-4c19-a904-faa92af4f0fe",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "log file",
+        "description": "create a simple log file"
+      },
+      "createdAt": "2025-12-11T18:26:45.776Z"
+    },
+    {
+      "id": "5d6748de-fb35-4e1a-9c59-79582af118a3",
+      "taskId": "b06113a9-92f4-4c56-8325-a2f394ba5573",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "login page",
+        "description": "digffsghjkliuyecv"
+      },
+      "createdAt": "2025-12-11T18:29:55.236Z"
+    },
+    {
+      "id": "776c712a-d07a-4507-9e58-12b4ab6cc212",
+      "taskId": "8a86fa5e-c21b-4f13-82f6-1e91bc806cd9",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "login page",
+        "description": "login page simple"
+      },
+      "createdAt": "2025-12-11T18:31:50.407Z"
+    },
+    {
+      "id": "802d7019-1101-4b87-92b1-a15dbf4b48f2",
+      "taskId": "5c5a5b00-4b02-403a-a4a6-948c8cc5893d",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "login page",
+        "description": "login page simple"
+      },
+      "createdAt": "2025-12-11T18:31:53.216Z"
+    },
+    {
+      "id": "aca8c421-266c-4df9-ac16-d122278aa5b7",
+      "taskId": "5591876f-1d65-452e-90bf-e9a62052f1df",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "login page",
+        "description": "login page simple"
+      },
+      "createdAt": "2025-12-11T18:33:27.226Z"
+    },
+    {
+      "id": "c24a1215-1222-4417-b99a-4beb38037e6d",
+      "taskId": "37eb596b-a803-43d7-a2d2-47dd2c2c5c08",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "login page",
+        "description": "login page simple"
+      },
+      "createdAt": "2025-12-11T18:33:28.566Z"
+    },
+    {
+      "id": "9a0e9673-ef72-48e9-af6c-251dbb73d786",
+      "taskId": "6b66cfab-dcbb-4166-9c65-f73236e483f1",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "login page",
+        "description": "login page simple"
+      },
+      "createdAt": "2025-12-11T18:33:29.224Z"
+    },
+    {
+      "id": "a1a2c037-d141-484e-b78d-8293aa6c2cab",
+      "taskId": "5b799486-5161-4d9c-990d-5dea5a3825b6",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "login page",
+        "description": "login page simple"
+      },
+      "createdAt": "2025-12-11T18:33:29.569Z"
+    },
+    {
+      "id": "5b254422-036d-48c1-9afd-e9d87866a46b",
+      "taskId": "7576099c-faba-4397-a524-2bac14f9b398",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "login page",
+        "description": "login page simple"
+      },
+      "createdAt": "2025-12-11T18:33:29.906Z"
+    },
+    {
+      "id": "051f1483-4906-4d39-a2ba-f75374229025",
+      "taskId": "840ab393-a3ec-4842-9a3e-23f2644b67bd",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "login",
+        "description": "logon page"
+      },
+      "createdAt": "2025-12-11T18:33:54.342Z"
+    },
+    {
+      "id": "32b0f2b9-3c69-49bc-9822-b9afcfe72d5a",
+      "taskId": "840ab393-a3ec-4842-9a3e-23f2644b67bd",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "deleted",
+      "changes": {},
+      "createdAt": "2025-12-11T18:34:06.470Z"
+    },
+    {
+      "id": "a7c4b753-e4d2-4586-8499-521d9deb8127",
+      "taskId": "1531e173-2bb1-4e79-a0a2-06ef86d775e7",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "deleted",
+      "changes": {},
+      "createdAt": "2025-12-11T18:34:10.630Z"
+    },
+    {
+      "id": "e722c824-47a5-4f69-b452-f73cd10d6a77",
+      "taskId": "8417dd45-da4a-4c83-ba8c-30c395b92e44",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "deleted",
+      "changes": {},
+      "createdAt": "2025-12-11T18:34:13.191Z"
+    },
+    {
+      "id": "81964d24-d112-4aef-961a-fe5126146422",
+      "taskId": "0f2ce99e-f0d9-45cd-9c5c-b62f95933419",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "deleted",
+      "changes": {},
+      "createdAt": "2025-12-11T18:34:28.681Z"
+    },
+    {
+      "id": "3fc2dd9a-2b1c-4fba-b107-f93b62327375",
+      "taskId": "2b324d93-72d8-41be-add1-95f6985ca558",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "deleted",
+      "changes": {},
+      "createdAt": "2025-12-11T18:34:36.157Z"
+    },
+    {
+      "id": "58e7909e-6059-4159-be0a-4f46b26b9a5f",
+      "taskId": "3533f90b-b742-4cb1-862d-2dea6bc1d184",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "deleted",
+      "changes": {},
+      "createdAt": "2025-12-11T18:34:38.977Z"
+    },
+    {
+      "id": "92f1defa-0aaa-4deb-8b1c-7f9866f719f1",
+      "taskId": "b06113a9-92f4-4c56-8325-a2f394ba5573",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "deleted",
+      "changes": {},
+      "createdAt": "2025-12-11T18:34:59.760Z"
+    },
+    {
+      "id": "f9483932-d1a1-4bcc-8ca3-39ba8ce8039b",
+      "taskId": "7576099c-faba-4397-a524-2bac14f9b398",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "deleted",
+      "changes": {},
+      "createdAt": "2025-12-11T18:35:29.789Z"
+    },
+    {
+      "id": "7a1f18e6-68f9-4e5f-aded-23043e499e6d",
+      "taskId": "9f2e7b37-33d9-4be2-8424-7c6c34a22279",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "deleted",
+      "changes": {},
+      "createdAt": "2025-12-11T18:35:35.207Z"
+    },
+    {
+      "id": "4459cb20-561a-4ae7-ada2-60c735dccbcd",
+      "taskId": "d95dba3f-97e3-4c19-a904-faa92af4f0fe",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "deleted",
+      "changes": {},
+      "createdAt": "2025-12-11T18:35:40.539Z"
+    },
+    {
+      "id": "a23cde96-a736-44cc-b70a-3f964d156d43",
+      "taskId": "6b6ee954-706e-4196-b27f-d9760f951333",
+      "userId": "8901ae0b-0f72-4669-9fc9-8459a6e2ef1d",
+      "action": "created",
+      "changes": {
+        "title": "signup page",
+        "description": "create a signup page"
+      },
+      "createdAt": "2025-12-11T18:36:11.412Z"
+    }
+  ]
+}
